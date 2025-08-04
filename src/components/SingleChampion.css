@@ -15,8 +15,8 @@
 }
 
 .foregroundContainer {
-  width: 332px;
-  padding: 0;
+  width: 324px;
+  padding: 8px;
   display: flex;
   background-color: #31313c;
 }

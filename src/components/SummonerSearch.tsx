@@ -607,7 +607,7 @@ export default class SummonerSearch extends React.Component {
                 }),
             );
 
-            // ✅ Store in MobX state
+            // Store in MobX state
             this.matchHistory = matchDetails.filter(Boolean); // filter out nulls if any
 
             console.log('Returning matchDetails:', this.matchHistory);
@@ -845,7 +845,6 @@ export default class SummonerSearch extends React.Component {
                                                                     </div>
                                                                     <div className="SummonerSpellAndRunesContainer">
                                                                         <div className="SummonerSpellContainer">
-                                                                            {/* Define spell1Name and spell2Name here */}
                                                                             {searchedParticipant && (
                                                                                 <>
                                                                                     {(() => {
